@@ -17,21 +17,21 @@ A.      With this On, Hold L and hit select to move the real time clock forward 
 
  <img width="483" height="316" alt="settings - run, rename, join, pickup, hold item" src="https://github.com/user-attachments/assets/c90a287d-90df-4620-a2f6-5bfd7a1bcb73" />
 
-3.     Walk/Run – choose to swap these so run is the default, and hold B to walk.
+3.   -  Walk/Run – choose to swap these so run is the default, and hold B to walk.
  
-4.     Renaming – Choose to have the game ask you to rename a pokemon once caught, or skip the question entirely.
+4.   -  Renaming – Choose to have the game ask you to rename a pokemon once caught, or skip the question entirely.
  
-5.     Join party – Choose to have the game ask if you want to replace a pokemon in your party with the one you just caught. If selected, the replaced pokemon will be sent to your pc in the same manor as the caught pokemon.
+5.   - Join party – Choose to have the game ask if you want to replace a pokemon in your party with the one you just caught. If selected, the replaced pokemon will be sent to your pc in the same manor as the caught pokemon.
  
-6.     Pickup/Honey – Choose to have all items obtained via pickup or Honey Gather go straight into your bag. This can happen even if the relevant pokemon has a hold item, and end of battle game-text will notify you of what item was picked up.
+6.   -  Pickup/Honey – Choose to have all items obtained via pickup or Honey Gather go straight into your bag. This can happen even if the relevant pokemon has a hold item, and end of battle game-text will notify you of what item was picked up.
  
-7.     Hold Item Refill – Choose to have consumable hold items be automatically replaced after battle, if one exists in your bag. End of battle text will note this occurred each time, and still happens if that pokemon is knocked out. Do note this only happens upon battle “completion” i.e defeating a trainer, or defeating or catching a wild pokemon. If you lose or run away, this will not occur.
+7.   -  Hold Item Refill – Choose to have consumable hold items be automatically replaced after battle, if one exists in your bag. End of battle text will note this occurred each time, and still happens if that pokemon is knocked out. Do note this only happens upon battle “completion” i.e defeating a trainer, or defeating or catching a wild pokemon. If you lose or run away, this will not occur.
 
  <img width="481" height="323" alt="settings - wild hold item, item finder, hatching, dexnav" src="https://github.com/user-attachments/assets/057adae0-24fa-457c-ad38-cebbd37af4fc" />
 
-8.     Wild Pokemon Hold Items – Choose to have wild pokemon be guaranteed to drop their hold item upon defeat, removing the need to consistently lead with pokemon that have access to thief, covet, etc. or catching pokemon and checking after the fact.
+8.   -  Wild Pokemon Hold Items – Choose to have wild pokemon be guaranteed to drop their hold item upon defeat, removing the need to consistently lead with pokemon that have access to thief, covet, etc. or catching pokemon and checking after the fact.
  
-9.     Item Find – Choose to use the game’s default Item Finder, or the Dowsing Machine, used in other base games and hacks. The Dowsing Machine is a one-time use key item that permanently places a white dot at the top left of your screen. When you are near a hidden item, arrows will appear inside it and guide you to the right direction, changing color as you get closer. When standing on the right spot and facing the right direction, it will change to a full dot, and pressing A will collect the item. You may only need to re-activate it when closing and reloading your game.
+9.   -  Item Find – Choose to use the game’s default Item Finder, or the Dowsing Machine, used in other base games and hacks. The Dowsing Machine is a one-time use key item that permanently places a white dot at the top left of your screen. When you are near a hidden item, arrows will appear inside it and guide you to the right direction, changing color as you get closer. When standing on the right spot and facing the right direction, it will change to a full dot, and pressing A will collect the item. You may only need to re-activate it when closing and reloading your game.
  
 10.  Egg Hatching – Choose to have all eggs hatch in 1 cycle (~255 steps). When checked, this applies only to eggs generated after the setting was changed. Existing eggs will match the setting that was active when they were generated.
  
@@ -47,8 +47,8 @@ B.      To search for a pokemon using DexNav, you must first have seen or caught
 
 C.      By search level 5, a successful scan will show a black bar at the bottom with various information: Whether it has a hold item, 3 stars denoting how many perfect IVs that pokemon has (Gold star = 1 perfect IV, with grey stars denoting you can get up to 3 perfect IVs in this way), the pokemon’s ability and egg move (if it has one), an eye with an arrow showing which direction the pokemon can be found, and its search level on the right.
                   i.          Changes from Unbound:
-1.      The hold item graphic is now not the generic hold item graphic from the party menu, but the actual item that pokemon is currently carrying. So for pokemon with 2 potential hold items, you will know which it has before starting the encounter.
-2.      In Unbound, search level and a random luck chance could drastically boost the level of a newly caught pokemon. Given the length and breadth of Monomyth, and how much clear work was put into a consistent leveling curve and catching up weaker pokemon, this function has been removed entirely.
+1.   -   The hold item graphic is now not the generic hold item graphic from the party menu, but the actual item that pokemon is currently carrying. So for pokemon with 2 potential hold items, you will know which it has before starting the encounter.
+2.   -   In Unbound, search level and a random luck chance could drastically boost the level of a newly caught pokemon. Given the length and breadth of Monomyth, and how much clear work was put into a consistent leveling curve and catching up weaker pokemon, this function has been removed entirely.
 D.      For better transparency into DexNav’s mechanics, two new screens have been added to the DexNav, with the dexnav open in an area with wild pokemon, press start while hovering over the pokemon of your choice to see a new screen that shows the exact percentages for the above elements to occur relative to that pokemon’s Search Level.
 
 <img width="748" height="484" alt="dexnav screen 2" src="https://github.com/user-attachments/assets/abc26248-5c17-4863-8fac-9c4991e269fe" />
