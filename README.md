@@ -6,8 +6,11 @@ I wanted to share my progress on a couple things and gauge community interest re
 Options Menu Additions:
 
  <img width="476" height="318" alt="settings - txt speed" src="https://github.com/user-attachments/assets/c430c12a-b72d-4d59-8272-4253b395f3c3" />
+ 
 1.     Text speed - Slow (base game speed), Fast, Instant
 A.      slow is 1 character per frame, fast is 2, and instant shows everything at once. some content, like in-game battle text, does not wait for an a press before moving to the next dialog, so 'instant' may make things harder to read, but if you pair this with no attack or pokemon animation, it can feel closer to a speedup without sacrificing music or other usability with game systems.
+
+<img width="480" height="331" alt="settings - rtc" src="https://github.com/user-attachments/assets/04a3c2df-a020-4432-a588-92257df36861" />
 
 2.     L Button – RTC button mapping
 A.      With this On, Hold L and hit select to move the real time clock forward one day, effective immediately. For interactables in the wild (apricorn trees, apricore balls), take one step and it will respawn. For NPC related daily events (the trading house in wormsborough), if you use it while inside that area, simply exit into a new area and come back. Hold L and hit Start to revert the time to your system’s clock (which also counts as moving the clock and will have the same effect). For those that don’t mind resetting the relevant system clock to reload daily events, this saves you the extra work outside the game and keeps everything in the game itself.
