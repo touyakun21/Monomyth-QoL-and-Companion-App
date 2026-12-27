@@ -14,7 +14,9 @@ A.      slow is 1 character per frame, fast is 2, and instant shows everything a
 
 2.     L Button – RTC button mapping
 A.      With this On, Hold L and hit select to move the real time clock forward one day, effective immediately. For interactables in the wild (apricorn trees, apricore balls), take one step and it will respawn. For NPC related daily events (the trading house in wormsborough), if you use it while inside that area, simply exit into a new area and come back. Hold L and hit Start to revert the time to your system’s clock (which also counts as moving the clock and will have the same effect). For those that don’t mind resetting the relevant system clock to reload daily events, this saves you the extra work outside the game and keeps everything in the game itself.
- 
+
+ <img width="483" height="316" alt="settings - run, rename, join, pickup, hold item" src="https://github.com/user-attachments/assets/c90a287d-90df-4620-a2f6-5bfd7a1bcb73" />
+
 3.     Walk/Run – choose to swap these so run is the default, and hold B to walk.
  
 4.     Renaming – Choose to have the game ask you to rename a pokemon once caught, or skip the question entirely.
@@ -24,7 +26,9 @@ A.      With this On, Hold L and hit select to move the real time clock forward 
 6.     Pickup/Honey – Choose to have all items obtained via pickup or Honey Gather go straight into your bag. This can happen even if the relevant pokemon has a hold item, and end of battle game-text will notify you of what item was picked up.
  
 7.     Hold Item Refill – Choose to have consumable hold items be automatically replaced after battle, if one exists in your bag. End of battle text will note this occurred each time, and still happens if that pokemon is knocked out. Do note this only happens upon battle “completion” i.e defeating a trainer, or defeating or catching a wild pokemon. If you lose or run away, this will not occur.
- 
+
+ <img width="481" height="323" alt="settings - wild hold item, item finder, hatching, dexnav" src="https://github.com/user-attachments/assets/057adae0-24fa-457c-ad38-cebbd37af4fc" />
+
 8.     Wild Pokemon Hold Items – Choose to have wild pokemon be guaranteed to drop their hold item upon defeat, removing the need to consistently lead with pokemon that have access to thief, covet, etc. or catching pokemon and checking after the fact.
  
 9.     Item Find – Choose to use the game’s default Item Finder, or the Dowsing Machine, used in other base games and hacks. The Dowsing Machine is a one-time use key item that permanently places a white dot at the top left of your screen. When you are near a hidden item, arrows will appear inside it and guide you to the right direction, changing color as you get closer. When standing on the right spot and facing the right direction, it will change to a full dot, and pressing A will collect the item. You may only need to re-activate it when closing and reloading your game.
@@ -32,13 +36,26 @@ A.      With this On, Hold L and hit select to move the real time clock forward 
 10.  Egg Hatching – Choose to have all eggs hatch in 1 cycle (~255 steps). When checked, this applies only to eggs generated after the setting was changed. Existing eggs will match the setting that was active when they were generated.
  
 11.  DexNav – Choose whether to use the DexNav as seen in Pokemon Unbound, with a few caveats.
+
+<img width="730" height="481" alt="dexnav screen 1" src="https://github.com/user-attachments/assets/555be675-b1fb-4df2-a6f9-6f6539125863" />
+
+About the Dexnav, and changes from Unbound:
 A.      Chain levels have been incorporated into Search Levels directly. As search levels are permanent, you no longer have to worry about unwittingly dropping chains from a random cutscene or other wild encounter, or building a chain just to have to throw it away due to real life circumstances forcing you to close the game. However, Chains in Unbound provided shiny roll bonuses at exact chain levels. To rectify this, starting from search level 50, you now get +5 shiny rolls every 10th search level, and from search level 100, you get +10 shiny rolls every 10th level. At the max search level of 255, you get +10 shiny rolls every encounter.
 B.      To search for a pokemon using DexNav, you must first have seen or caught the pokemon. Once seen or caught, you can select it in dexnav and ‘scan’, or register it to the R button, which will scan for that pokemon each time you press it. If successful, a land or water wild spot in that zone will shake, and if you reach it, an encounter with that pokemon is guaranteed. If it fails, a message will say so, and you must take 1 step before you can use it again. “Seen” pokemon have a successful scan rate equal to twice their spawn rate in that zone, while “caught” Pokemon have a much higher success rate that is further modified by search level, eventually becoming guaranteed scans.
+
+<img width="967" height="643" alt="dexnav 4" src="https://github.com/user-attachments/assets/97453f0c-5a9e-4e83-8cec-5cf42d14308a" />
+
 C.      By search level 5, a successful scan will show a black bar at the bottom with various information: Whether it has a hold item, 3 stars denoting how many perfect IVs that pokemon has (Gold star = 1 perfect IV, with grey stars denoting you can get up to 3 perfect IVs in this way), the pokemon’s ability and egg move (if it has one), an eye with an arrow showing which direction the pokemon can be found, and its search level on the right.
                   i.          Changes from Unbound:
 1.      The hold item graphic is now not the generic hold item graphic from the party menu, but the actual item that pokemon is currently carrying. So for pokemon with 2 potential hold items, you will know which it has before starting the encounter.
 2.      In Unbound, search level and a random luck chance could drastically boost the level of a newly caught pokemon. Given the length and breadth of Monomyth, and how much clear work was put into a consistent leveling curve and catching up weaker pokemon, this function has been removed entirely.
 D.      For better transparency into DexNav’s mechanics, two new screens have been added to the DexNav, with the dexnav open in an area with wild pokemon, press start while hovering over the pokemon of your choice to see a new screen that shows the exact percentages for the above elements to occur relative to that pokemon’s Search Level.
+
+<img width="748" height="484" alt="dexnav screen 2" src="https://github.com/user-attachments/assets/abc26248-5c17-4863-8fac-9c4991e269fe" />
+
+<img width="718" height="481" alt="dexnav screen 3" src="https://github.com/user-attachments/assets/d888339c-5b8e-4b1d-9cd9-492134786758" />
+
+
                   i.          This first screen will show your pokemon’s search level, and the current odds for it to have an egg move, perfect IVs and how many of them, shiny rolls, and the chance for it to have a hidden ability. The background display changes depending on if that pokemon is found on land or water, and the zone you are in. All egg moves a pokemon can learn have an equal chance of appearing via DexNav scan.
 1.      Changes from unbound:
 A.      The mechanics related to friend codes unlocking hidden abilities in Monomyth have been preserved. Without a registered friend code for a specific pokemon, you will not be able to find their hidden ability in this manner. Once it is registered, the odds increase according to search level and are equal to Unbound.
@@ -51,12 +68,21 @@ Other QoL Changes:
  
 13.  The brother now offers tutorials for the pokedex, dexnav, and move learning. Asking “How’s it goin?” defaults to his base game dialog. Choosing dexnav will have him explain the basics, and while move learning wont need to anything new, he will clearly inform you about the limitations concerning tutor moves and egg moves. This includes that tutor moves are only taught once, and that both tutor moves and egg moves are *permanently* removed if you replace them (mostly…see further below).
 
-A.      QoL 13-A: If you are learning a new move and select a move to replace that is either an Egg move or Tutor move, a new popup will display and let you know that is the case, and ask for your confirmation. Vanilla Monomyth does not keep egg moves or tutor moves in a pokemon’s memory, so once deleted you cannot learn it again in any way, and if a tutor move is deleted, the tutor will not teach this move again.
- 
+<img width="734" height="475" alt="egg move delete warning" src="https://github.com/user-attachments/assets/8456701a-33a2-4528-af2b-ca54687854d3" />
+
+A.      QoL 13-A: If you are learning a new move and select a move to replace that is either an Egg move or Tutor move, a new popup will display and let you know that is the case, and ask for your confirmation. Monomyth does not keep egg moves or tutor moves in a pokemon’s memory, so once deleted you cannot learn it again in any way, and if a tutor move is deleted, the tutor will not teach this move again.
+
+ <img width="725" height="497" alt="move item party" src="https://github.com/user-attachments/assets/db5bf95c-0944-443c-8e7c-8cfe1a762f3c" />
+
 14.  You can now move items between party pokemon. Select a pokemon and choose item, and you will now see Give, Take, and Move, allowing you to move or switch items between them without going in and out of the bag.
- 
+
+ <img width="721" height="478" alt="party menu pokedex" src="https://github.com/user-attachments/assets/dd82efbf-373b-4ffb-95b8-ab81054f4308" />
+
 15.  You can now access a specific pokemon’s Pokedex entry via the party menu. Select any pokemon and choose “Pokedex” to be sent directly to that pokemon’s pokedex page. Aside from minor QoL, this has a bigger function in regards to the following point.
- 
+
+ <img width="772" height="560" alt="pokedex move relearn 1" src="https://github.com/user-attachments/assets/a1dbad11-affb-417a-9d89-7709524d5c47" />
+<img width="743" height="494" alt="pokedex move relearn 2" src="https://github.com/user-attachments/assets/78b76fa8-d49d-486f-a53c-4ce5caea0a60" />
+
 16.  Once you obtain the upgraded pokedex late into the postgame story, you can relearn or learn any of a pokemon’s available Egg moves, tutor moves, level up moves, and any learnable TMs or Hms that you own, straight from their pokedex page. All available moves will be highlighted red, and you can press A on any move to bring up their moveset and choose a replacement, all within the pokedex screen itself. The text will appear in the grey bar below the move list. This will only make available the TMs and Hms you own, moves already learned by level up, and egg moves that pokemon line has already learned, explained below.
 A.      With this feature unlocked, Egg Moves and Tutor Moves are now learned across an entire pokemon family. If you breed or catch a Leonte via dexnav that knows parting shot, or teach one the Tutor Move South Wind, all future Leonte and Anolith can learn those moves from their pokedex page. To access it, however, you must select ‘pokedex’ from their menu in the party screen. If you select pokedex on the main menu and pick any pokemon, their move list will not be interactable, as with the vanilla game. This is so the game knows where the move to be learned is going (both pokemon species and level), and prevent pokemon from learning moves they normally couldn’t. This also allows you to train new pokemon in the same family in the future without losing a limited tutor move, or time you put into teaching an egg move (if you find a shiny or a new pokemon color you prefer).
                   i.          As with search levels, egg and tutor memory is permanent once you save. They carry over into new game+, and future new games if you did not delete the save file. As the upgraded pokedex also carries over into new game+, this should greatly streamline a 2nd play.
