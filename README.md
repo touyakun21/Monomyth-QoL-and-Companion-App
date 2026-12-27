@@ -8,7 +8,7 @@ Options Menu Additions:
  <img width="476" height="318" alt="settings - txt speed" src="https://github.com/user-attachments/assets/c430c12a-b72d-4d59-8272-4253b395f3c3" />
  
 1.     Text speed - Slow (base game speed), Fast, Instant
-A.      slow is 1 character per frame, fast is 2, and instant shows everything at once. some content, like in-game battle text, does not wait for an a press before moving to the next dialog, so 'instant' may make things harder to read, but if you pair this with no attack or pokemon animation, it can feel closer to a speedup without sacrificing music or other usability with game systems.
+A.      slow is 1 character per frame, fast is 2, and instant shows everything at once. some content, like in-game battle text, does not wait for an A press before moving to the next dialog, so 'instant' may make things harder to read, but if you pair this with no attack or pokemon animation, it can feel closer to a speedup without sacrificing music or other usability with game systems.
 
 <img width="480" height="331" alt="settings - rtc" src="https://github.com/user-attachments/assets/04a3c2df-a020-4432-a588-92257df36861" />
 
