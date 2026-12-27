@@ -40,7 +40,9 @@ A.      With this On, Hold L and hit select to move the real time clock forward 
 <img width="730" height="481" alt="dexnav screen 1" src="https://github.com/user-attachments/assets/555be675-b1fb-4df2-a6f9-6f6539125863" />
 
 About the Dexnav, and changes from Unbound:
+
 A.      Chain levels have been incorporated into Search Levels directly. As search levels are permanent, you no longer have to worry about unwittingly dropping chains from a random cutscene or other wild encounter, or building a chain just to have to throw it away due to real life circumstances forcing you to close the game. However, Chains in Unbound provided shiny roll bonuses at exact chain levels. To rectify this, starting from search level 50, you now get +5 shiny rolls every 10th search level, and from search level 100, you get +10 shiny rolls every 10th level. At the max search level of 255, you get +10 shiny rolls every encounter.
+
 B.      To search for a pokemon using DexNav, you must first have seen or caught the pokemon. Once seen or caught, you can select it in dexnav and ‘scan’, or register it to the R button, which will scan for that pokemon each time you press it. If successful, a land or water wild spot in that zone will shake, and if you reach it, an encounter with that pokemon is guaranteed. If it fails, a message will say so, and you must take 1 step before you can use it again. “Seen” pokemon have a successful scan rate equal to twice their spawn rate in that zone, while “caught” Pokemon have a much higher success rate that is further modified by search level, eventually becoming guaranteed scans.
 
 <img width="967" height="643" alt="dexnav 4" src="https://github.com/user-attachments/assets/97453f0c-5a9e-4e83-8cec-5cf42d14308a" />
