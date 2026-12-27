@@ -88,9 +88,11 @@ A.      QoL 13-A: If you are learning a new move and select a move to replace th
 <img width="774" height="560" alt="pokedex move relearn 4" src="https://github.com/user-attachments/assets/b8162514-a23a-482c-b590-19815daf6dcf" />
 
 16.  Once you obtain the upgraded pokedex late into the postgame story, you can relearn or learn any of a pokemon’s available Egg moves, tutor moves, level up moves, and any learnable TMs or Hms that you own, straight from their pokedex page. All available moves will be highlighted red, and you can press A on any move to bring up their moveset and choose a replacement, all within the pokedex screen itself. The text will appear in the grey bar below the move list. This will only make available the TMs and Hms you own, moves already learned by level up, and egg moves that pokemon line has already learned, explained below.
+
 A.      With this feature unlocked, Egg Moves and Tutor Moves are now learned across an entire pokemon family. If you breed or catch a Leonte via dexnav that knows parting shot, or teach one the Tutor Move South Wind, all future Leonte and Anolith can learn those moves from their pokedex page. To access it, however, you must select ‘pokedex’ from their menu in the party screen. If you select pokedex on the main menu and pick any pokemon, their move list will not be interactable, as with the vanilla game. This is so the game knows where the move to be learned is going (both pokemon species and level), and prevent pokemon from learning moves they normally couldn’t. This also allows you to train new pokemon in the same family in the future without losing a limited tutor move, or time you put into teaching an egg move (if you find a shiny or a new pokemon color you prefer).
-                  i.          As with search levels, egg and tutor memory is permanent once you save. They carry over into new game+, and future new games if you did not delete the save file. As the upgraded pokedex also carries over into new game+, this should greatly streamline a 2nd play.
-                ii.          Egg and Tutor moves are registered in the upgraded pokedex from the beginning of the game, even before you obtain it, so every pokemon you’ve found or hatched an egg move or taught a tutor move will that move registered to its species line permanently, even if you replace the move or release the pokemon later.
+
+   i.          As with search levels, egg and tutor memory is permanent once you save. They carry over into new game+, and future new games if you did not delete the save file. As the upgraded pokedex also carries over into new game+, this should greatly streamline a 2nd play.
+   ii.          Egg and Tutor moves are registered in the upgraded pokedex from the beginning of the game, even before you obtain it, so every pokemon you’ve found or hatched an egg move or taught a tutor move will that move registered to its species line permanently, even if you replace the move or release the pokemon later.
 
  <img width="712" height="479" alt="old bay island fly shortcut" src="https://github.com/user-attachments/assets/90a07527-312f-4dfb-9dbf-e8c32f640346" />
 
@@ -111,8 +113,8 @@ The companion app is a comprehensive companion to track progress, rate your team
 <img width="1903" height="837" alt="pokedex 4 show evolutions" src="https://github.com/user-attachments/assets/f8afa367-f01a-4fa4-85ea-879a36b5309d" />
 <img width="1903" height="538" alt="pokedex 6 pokedex progress" src="https://github.com/user-attachments/assets/1c243033-6097-4c71-addf-534ae8c895c9" />
 <img width="1880" height="789" alt="pokedex 7 pokemon to catch" src="https://github.com/user-attachments/assets/8ced7005-4644-4130-9605-40146a5bb43c" />
-
-
+<img width="1875" height="896" alt="pokedex 5 egg moves 1" src="https://github.com/user-attachments/assets/373656e3-576b-4224-ad81-803416184da4" />
+<img width="1896" height="958" alt="pokedex 5 egg moves 2" src="https://github.com/user-attachments/assets/112e44fd-b9bc-46f4-af2d-65ca77b1f4a6" />
 
 1.	Main pokedex
 a.	The main pokedex page not only houses the pokedex proper, but a number of filters that allow you to search for pokemon in your existing pokedex in a number of ways, as well as show succinct lists for any new egg moves or tutor moves you’ve unlocked. Spoiler free settings allow you to decide to display anywhere from the entirety of the games egg and tutor moves, or to only show what’s available based on the pokemon you have registered as caught.
@@ -136,21 +138,29 @@ e.	Egg moves display all possible egg moves a pokemon can learn, though it also 
 <img width="884" height="788" alt="spoiler unlocks" src="https://github.com/user-attachments/assets/46abe7a1-f2db-4b2f-a0cf-8bd325dd24da" />
 <img width="876" height="708" alt="spoiler free settings" src="https://github.com/user-attachments/assets/e1b9b51e-1ff8-4de2-bb78-f4a77784c51e" />
 
-3.	Spoiler Unlocks
+2.	Spoiler Unlocks
 a.	Spoiler Unlocks is how you will manage how content is dolled out to you via the companion app. Typing in a new area name will “unlock it”, meaning the pokemon and items that are available in that location will potentially display. As there is no true direct link between the dex and the game, this will always at least display the land-based pokemon that can be caught in the wild in that new area. If you enter a later area name, but either didn’t or forgot to enter story-based area names inbetween that and your last entry, the dex will unlock them automatically for you. 
 b.	With the above settings checked, however, this is the only new information that will display. Showing newly discoverable TMs or Tutor moves will only occur after you find and register them on the item tracker tab, and pokemon catchable only via fishing rod, surf, rock smash, etc. will also only display after you have registered that you own those items. This will also dynamically update the move and egg lists of pokemon in your pokedex, so that you will only ever see information in these areas relevant to what you can actually do in your game in the moment.
 
 <img width="1910" height="918" alt="moves 1" src="https://github.com/user-attachments/assets/8dea4ccb-d38a-4306-a477-b2aee8303e74" />
 
-5.	The moves, abilities, TMs, Tutors, Items, and Vendors tabs all show their relevant information based on the areas and items/tutors you have unlocked. 
+3.	The moves, abilities, TMs, Tutors, Items, and Vendors tabs all show their relevant information based on the areas and items/tutors you have unlocked. 
 
 <img width="2496" height="1235" alt="team builder 1" src="https://github.com/user-attachments/assets/6da75222-bdf8-4a31-adee-212c1d2da7d9" />
 <img width="2521" height="1360" alt="team builder 2" src="https://github.com/user-attachments/assets/5cd28852-3d6c-4a22-bc73-4b3b606347ac" />
 <img width="1729" height="1141" alt="team builder 3" src="https://github.com/user-attachments/assets/d2e413ac-8c03-47f8-8c20-1b5d32209a37" />
 
-6.	Team Builder:
+4.	Team Builder:
 a.	The team builder is where you can register your current team and up to 6 more pokemon, both for record keeping and evaluation. Shorthand move descriptions keep information concise and organized, and you can also record pokemon levels, so that any move suggestions given to you in evaluations will be relevant to your exact team and what they can learn. This is not meant for anything competitive, but a casual space where you can get a quick reference to enemy types you are strong or weak against, what areas you could improve, identifying some basic archetypes you may be lacking in (physical/special sweepers, walls, etc.) and what you can realistically do with your existing pokemon team to cover up those holes, before resorting to building new pokemon entirely.
-7.	Main and Side Quests
+
+<img width="1934" height="956" alt="SF quest page 1" src="https://github.com/user-attachments/assets/8112ee7f-ec6e-44d2-bf76-a163491c2a06" />
+
+5.	Main and Side Quests
 a.	The main and side quest pages come with two separate functions. When checked in spoiler free, they are open journals with which you can write up any notes and in any way you like. If you find something relevant you want to note on the world map (and you’ve marked it as available to use), you can click to pin the exact spot on the world map, and its coordinates will be saved next to that quest step for you to reference later. You can also freely search among all the different categories within the journal, so you can write specific keywords if you like, for example, and be able to reference and display just the exact information where those keywords were entered.
 b.	 If you want the full guide displayed while in spoiler free mode, however, quests will display for you step by step, and you must check a given quest step before the next one displays, allowing you to keep your spot and review what you’ve done before. 
+
+<img width="949" height="661" alt="world map 2" src="https://github.com/user-attachments/assets/e4ed3986-9941-40a4-8de3-8bbd248c99ce" />
+
+6.	World Map
+a.	Finally, the world map houses the entirety of every npc, item, hidden item, and map tile in the game. You can choose to have this all readily available, hide the world map entirely, or have a completely blank world map that unlocks empty map tiles only as you unlock the area. You can then add your own custom map pins and comments to track your progress in the way that you want. the circled pin above links to the comment made in the main quest image above that!
 
