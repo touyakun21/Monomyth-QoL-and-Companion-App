@@ -59,8 +59,11 @@ D.      For better transparency into DexNav’s mechanics, two new screens have 
    i.  This first screen will show your pokemon’s search level, and the current odds for it to have an egg move, perfect IVs and how many of them, shiny rolls, and the chance for it to have a hidden ability. The background display changes depending on if that pokemon is found on land or water, and the zone you are in. All egg moves a pokemon can learn have an equal chance of appearing via DexNav scan.
 1.      Changes from unbound:
 A.      The mechanics related to friend codes unlocking hidden abilities in Monomyth have been preserved. Without a registered friend code for a specific pokemon, you will not be able to find their hidden ability in this manner. Once it is registered, the odds increase according to search level and are equal to Unbound.
+   
    ii.          You can press start again on the first screen to see a multi-page breakdown outlining all percentages according to search level, and other facets regarding search mechanics.
+   
    iii.          Super Luck and Compound Eyes retain their ability to increase hold item odds via DexNav. If your lead pokemon has either of these abilities, it greatly increases the odds of a wild pokemon having a hold item. You can find exact information on page 3 of the second systems screen in DexNav.
+
 E.       As mentioned, Search Levels per pokemon are permanent to your file, and carry over to New Game+. Due to how this and other new information is stored in the rom, Search Levels will persist even if you start a brand new game. If you wish for a completely fresh save, you must remove the save file entirely and let the rom load a new one, or if on real hardware, delete the entire save file at the intro screen by holding Up and Select, then pressing B.
 F.       NOTE: while using the DexNav is a playstyle choice that makes pokemon collection more efficient, learning egg moves in this way allows you to learn your pokemon’s egg moves potentially much sooner than the game originally intended. Whether you see this as a fun feature, or a method that cheapens the game’s difficulty, just be aware before choosing to use it.
 Other QoL Changes:
